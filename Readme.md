@@ -1,6 +1,6 @@
 # ThinkStrange Official Website
 
-Welcome to the official repository for the ThinkStrange website. ThinkStrange is a service startup company that offers web development, UI/UX design, and no-code template solutions to clients. This repository contains the source code for our official website.
+Welcome to the official repository for the ThinkStrange website. ThinkStrange is a SaaS advisory and implementation firm. We help businesses select, implement, integrate and support the cloud software that runs their operations. This repository contains the source code for our official website.
 
 ## Table of Contents
 
@@ -10,7 +10,7 @@ Welcome to the official repository for the ThinkStrange website. ThinkStrange is
 
 ## About ThinkStrange
 
-ThinkStrange is a service-oriented startup company that specializes in providing cutting-edge web development, UI/UX design, and no-code template solutions to our clients. Our website serves as a showcase of our expertise and portfolio.
+ThinkStrange works across the full SaaS lifecycle: advisory and selection, implementation and configuration, integration and automation, data migration and reporting, security and access governance, and managed support. Our coverage spans finance, sales and customer service, marketing, HR, IT operations, cybersecurity, collaboration, developer and data tools, supply chain, commerce and industry-specific platforms. The full platform directory is on the homepage.
 
 - Official Website: [https://www.thinkstrange.org](https://www.thinkstrange.com)
 - Contact: [admin@thinkstrange.org](mailto:admin@thinkstrange.org)

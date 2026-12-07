@@ -1,7 +1,7 @@
 const splash = document.querySelector(".splash");
 document.addEventListener("DOMContentLoaded", (e) => {
   setTimeout(() => {
-    splash.classList.add("display-none");
+    if (splash) splash.classList.add("display-none");
   }, 1000);
 });
 
@@ -42,39 +42,39 @@ const image = document.getElementById("procedure-image");
 
 const contentData = {
   description: {
-    title: "Planning",
+    title: "Discovery",
     paragraph:
-      "Understanding and defining the project flow to establish the goals and vision of the project to ensure we capture all the requirements.<br><br> Planning is the compass that guides our journey towards success. It's the meticulous art of charting a course, setting objectives, and organizing resources to reach our goals. From the inception of an idea to the execution of a project, planning is the foundation upon which we build our path to prosperity. <br><br> It enables us to anticipate challenges, allocate resources efficiently, and stay agile in an ever-changing world.",
+      "We review your current tools, processes, data and pain points with the people who use them every day.<br><br>The outcome is a documented set of requirements, priorities and success measures that the rest of the engagement is built on.",
     imageSrc: "assets/images/operations/1.gif",
   },
   palette: {
-    title: "Design",
+    title: "Solution design",
     paragraph:
-      "An iterative and collaborative phase where cross-functional teams work together to create and refine the product's design. <br><br>Unlike traditional Waterfall approaches, design in Agile is not a one-time, upfront activity but a continuous and evolving process throughout the project. <br><br>Design work typically involves user experience (UX) and user interface (UI) design, architecture design, and any other necessary design elements. Agile teams focus on delivering incremental value and frequently seek feedback from stakeholders and end-users to adapt and refine the design as the project progresses.",
+      "We select or confirm the platform, then design the target configuration: data model, roles and permissions, workflows, approvals and integrations.<br><br>You review and sign off the design before any build work begins.",
     imageSrc: "assets/images/operations/2.jpeg",
   },
   code: {
-    title: "Development",
+    title: "Configuration",
     paragraph:
-      "This phase emphasizes iterative, incremental progress, with the development team working on small, manageable portions of the project called 'user stories' or 'features.'<br><br>Development occurs in short time frames known as sprints, which typically last two to four weeks. <br><br>Agile promotes collaboration within cross-functional teams, including developers, testers, and sometimes designers, to ensure a holistic approach to building the product.",
+      "We configure the platform, build integrations and automations, and migrate data from legacy systems in iterative cycles.<br><br>Each cycle ends with a walkthrough so your team can give feedback early.",
     imageSrc: "assets/images/operations/3.jpeg",
   },
   bug_report: {
     title: "Testing",
     paragraph:
-      "Testing occurs throughout the project, not as a separate phase at the end. Agile promotes a 'test early and often' approach, where testing is performed continuously during each sprint or iteration. <br><br>Testing encompasses various activities, including unit testing, integration testing, user acceptance testing, and quality assurance. Testers work closely with developers to ensure that new features or changes meet the specified requirements and function correctly. <br><br>Agile testing also focuses on validating that the product aligns with user expectations and feedback, enabling quick adjustments and improvements.",
+      "We test configurations, integrations and migrated data against the agreed requirements, then run user acceptance testing with your team.<br><br>Issues are tracked and resolved before go-live is approved.",
     imageSrc: "assets/images/operations/4.jpeg",
   },
   deployed_code: {
-    title: "Deployment",
+    title: "Go-live",
     paragraph:
-      "Unlike traditional software development, where deployment often occurs as a single, major event at the end of a project, Agile emphasizes frequent and incremental releases. <br><br>This approach enables the team to provide value to the customer early and often, as each iteration typically results in a potentially shippable product increment. Deployment in Agile is typically automated to ensure a smooth and efficient release process. <br><br>Continuous integration and continuous delivery (CI/CD) pipelines are often used to automate the building, testing, and deployment of software.",
+      "We plan the cutover, train users and administrators, and provide close support during the first weeks of live use.<br><br>Documentation and admin guides are handed over so your team can run the platform with confidence.",
     imageSrc: "assets/images/operations/5.gif",
   },
   fact_check: {
-    title: "Review & Maintenance",
+    title: "Optimization",
     paragraph:
-      "The maintenance stage represents the ongoing activities and efforts to support, enhance, and sustain the product after it has been deployed to users. <br><br>Maintenance is a crucial part of the product lifecycle and typically includes tasks such as bug fixes, performance optimization, security updates, and the development of new features or improvements based on user feedback and changing requirements. <br><br>Agile approaches prioritize the concept of 'continuous improvement,' which means that maintenance work is carried out iteratively and in response to evolving needs.",
+      "After go-live we monitor adoption and performance, manage vendor releases and upgrades, and review licence usage.<br><br>We recommend improvements as your processes and requirements change.",
     imageSrc: "assets/images/operations/6.gif",
   },
 };
@@ -114,8 +114,10 @@ function toggleTheme() {
 
 themeButton.addEventListener("click", toggleTheme);
 
-icons[0].classList.add("active");
-updateContentAndStyle(icons[0]);
+if (icons.length) {
+  icons[0].classList.add("active");
+  updateContentAndStyle(icons[0]);
+}
 
 icons.forEach((icon) => {
   icon.addEventListener("click", () => {

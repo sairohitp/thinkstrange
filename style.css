@@ -1120,3 +1120,200 @@ ol ol > li:before {
         font-size: 18px;
   }
 }
+
+/* SaaS repositioning: shared components */
+a.button,
+a.button:link,
+a.button:visited {
+  display: inline-block;
+  padding: 18px 60px;
+  border-radius: 1000px;
+  background-color: black;
+  color: white;
+  border: 1px solid white;
+  font-size: 12px;
+  font-weight: 700;
+  width: fit-content;
+  transition: background-color 200ms, color 200ms, border-color 200ms;
+}
+
+a.button:hover {
+  background-color: white;
+  color: black;
+  border-color: black;
+}
+
+a#navbutton {
+  padding: 14px 40px;
+}
+
+button.navchild-icon {
+  line-height: 1;
+  width: 42px;
+  height: 42px;
+  padding: 0;
+}
+
+a:focus-visible,
+button:focus-visible,
+summary:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid black;
+  outline-offset: 3px;
+}
+
+section[id] {
+  scroll-margin-top: 80px;
+}
+
+.section-heading {
+  margin-top: 0;
+}
+
+.section-sub {
+  margin-bottom: 60px;
+}
+
+.service-list {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  column-gap: 80px;
+}
+
+.service-list .service {
+  background-color: transparent;
+  border-radius: 0;
+  padding: 28px 0;
+  border-top: 1px solid #dddddd;
+}
+
+.service-list .service:hover {
+  cursor: default;
+  background-color: transparent;
+}
+
+.service-list .servicetitle {
+  margin: 0 0 8px 0;
+}
+
+.service-list h4 {
+  margin: 0;
+  color: #555555;
+}
+
+.platforms-subsection {
+  padding: 0px 0px 150px 0px;
+}
+
+.platform-grid {
+  display: grid;
+  gap: 12px;
+}
+
+.hero-subsection > div:nth-child(1) {
+  gap: 48px;
+}
+
+.platform-domain {
+  background-color: #f5f5f5;
+  border-radius: 20px;
+}
+
+.platform-domain summary {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  padding: 24px 28px;
+  cursor: pointer;
+  list-style: none;
+  border-radius: 20px;
+}
+
+.platform-domain summary::-webkit-details-marker {
+  display: none;
+}
+
+.platform-domain summary::after {
+  content: "+";
+  font-size: 20px;
+  font-weight: 400;
+  width: 20px;
+  text-align: center;
+}
+
+.platform-domain[open] summary::after {
+  content: "\2212";
+}
+
+.platform-name {
+  font-size: 16px;
+  font-weight: 600;
+  flex: 1;
+}
+
+.platform-count {
+  font-size: 12px;
+  color: #555555;
+  font-variant-numeric: tabular-nums;
+}
+
+.platform-list {
+  list-style: none;
+  margin: 0;
+  padding: 0 28px 20px 28px;
+}
+
+.platform-list li {
+  display: grid;
+  grid-template-columns: 260px 1fr;
+  gap: 16px;
+  padding: 12px 0;
+  border-top: 1px solid #dddddd;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.platform-cat {
+  font-weight: 600;
+}
+
+.platform-cat abbr {
+  text-decoration: none;
+  cursor: help;
+}
+
+.platform-vendors {
+  color: #555555;
+}
+
+.platform-note {
+  margin-top: 40px;
+  line-height: 1.5;
+  color: #555555;
+}
+
+#checkflex {
+  border: none;
+  padding: 0;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+    animation: none !important;
+  }
+  .fade-in {
+    opacity: 1;
+  }
+}

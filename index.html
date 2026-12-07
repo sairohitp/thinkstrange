@@ -4,7 +4,8 @@
     <meta charset="UTF-8" />
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>ThinkStrange</title>
+    <title>ThinkStrange | SaaS Advisory, Implementation and Integration</title>
+    <meta name="description" content="ThinkStrange helps businesses select, implement, integrate and support SaaS platforms across finance, sales, marketing, HR, IT, security, data, supply chain and commerce." />
     <link rel="stylesheet" href="style.css" />
     <link
       rel="stylesheet"
@@ -47,6 +48,9 @@
           <a href="#Services">
             <div class="navchild">Services</div>
           </a>
+          <a href="#Platforms">
+            <div class="navchild">Platforms</div>
+          </a>
           <a href="#FAQs">
             <div class="navchild">FAQs</div>
           </a>
@@ -54,12 +58,12 @@
         </div>
         <div>
           <div>
-            <a href="#CTA"><button id="navbutton">Enquire</button></a>
+            <a href="#CTA" class="button" id="navbutton">Enquire</a>
           </div>
 
-          <div class="navchild-icon">
-            <i class="fa-solid fa-circle-half-stroke"></i>
-          </div>
+          <button type="button" class="navchild-icon" aria-label="Toggle dark theme">
+            <i class="fa-solid fa-circle-half-stroke" aria-hidden="true"></i>
+          </button>
         </div>
       </div>
     </nav>
@@ -69,102 +73,244 @@
         <div>
           <div>
             <h2>
-              Crafting digital experiences that leave a <br />lasting
-              impression, not just a footprint.
+              SaaS selection, implementation and integration<br />for growing
+              businesses.
             </h2>
             <h3>
-              We help your personal and business needs reach new heights<br />with
-              custom web design and development.
+              We help teams choose, configure and connect the software that runs
+              their business: 107 software categories across ten business
+              functions, plus industry platforms for ten sectors.
             </h3>
           </div>
-          <a href="#CTA"><button>Enquire</button></a>
-        </div>
-        <div>
-          <img />
+          <a href="#CTA" class="button">Plan your software stack</a>
         </div>
       </div>
     </section>
 
     <section id="Services">
       <div class="subsection services-subsection">
-        <center>
-          <h2 style="margin-top: 0">
-            Looking to find web services for your needs?
-          </h2>
-        </center>
-        <center>
-          <h3>Innovative web design and development at your service.</h3>
-        </center>
+        <h2 class="section-heading">Services across the software lifecycle</h2>
+        <h3 class="section-sub">
+          From the first shortlist to day-to-day administration after go-live.
+        </h3>
 
-        <div class="gallery">
+        <div class="service-list">
           <div class="service">
-            <div class="serviceicon">
-              <span class="material-symbols-outlined"> desktop_windows </span>
-            </div>
-            <h3 class="servicetitle">Web Development</h3>
-            <h4>
-              We build custom websites to meet the unique needs of your
-              business. We offer website design and development, content
-              management system (CMS) development, and website optimization and
-              maintenance.
-            </h4>
+            <h3 class="servicetitle">Advisory and selection</h3>
+            <h4>We map your processes, shortlist platforms against your requirements and budget, and run structured vendor evaluations so the choice is documented and defensible.</h4>
           </div>
           <div class="service">
-            <div class="serviceicon">
-              <span class="material-symbols-outlined"> smartphone </span>
-            </div>
-            <h3 class="servicetitle">App Development</h3>
-            <h4>
-              We help you create and maintain websites and applications without
-              writing any code. We choose the right platform for your needs and
-              build a custom solution that meets your specific requirements.
-            </h4>
+            <h3 class="servicetitle">Implementation and configuration</h3>
+            <h4>We configure the selected platform to your workflows, roles and approval rules, then train your team and support the go-live.</h4>
           </div>
           <div class="service">
-            <div class="serviceicon">
-              <span class="material-symbols-outlined"> palette </span>
-            </div>
-            <h3 class="servicetitle">UI / UX Design</h3>
-            <h4>
-              We create user-friendly and visually appealing interfaces for your
-              websites and applications. We offer user research and analysis,
-              wireframing and prototyping, visual design, and usability testing.
-            </h4>
+            <h3 class="servicetitle">Integration and automation</h3>
+            <h4>We connect your systems through native connectors, iPaaS tools or APIs so data moves between CRM, ERP, HR and support tools without manual re-entry.</h4>
           </div>
           <div class="service">
-            <div class="serviceicon">
-              <span class="material-symbols-outlined"> brush </span>
-            </div>
-            <h3 class="servicetitle">Graphic Design</h3>
-            <h4>
-              We help you create and maintain websites and applications without
-              writing any code. We choose the right platform for your needs and
-              build a custom solution that meets your specific requirements.
-            </h4>
+            <h3 class="servicetitle">Data migration and reporting</h3>
+            <h4>We cleanse and migrate records from legacy systems and spreadsheets, then set up the dashboards and reports your leadership relies on.</h4>
           </div>
           <div class="service">
-            <div class="serviceicon">
-              <span class="material-symbols-outlined"> team_dashboard </span>
-            </div>
-            <h3 class="servicetitle">No–code solutions</h3>
-            <h4>
-              We help you create and maintain websites and applications without
-              writing any code. We choose the right platform for your needs and
-              build a custom solution that meets your specific requirements.
-            </h4>
+            <h3 class="servicetitle">Security and access governance</h3>
+            <h4>We set up single sign-on, role-based access and audit trails across your SaaS estate, aligned to your compliance requirements.</h4>
           </div>
           <div class="service">
-            <div class="serviceicon">
-              <span class="material-symbols-outlined"> settings </span>
-            </div>
-            <h3 class="servicetitle">Advanced A.I Prompting</h3>
-            <h4>
-              We help you create and maintain websites and applications without
-              writing any code. We choose the right platform for your needs and
-              build a custom solution that meets your specific requirements.
-            </h4>
+            <h3 class="servicetitle">Managed support and optimization</h3>
+            <h4>After go-live we handle administration, upgrades and user requests, and review licence usage to remove unused seats and overlapping tools.</h4>
           </div>
         </div>
+      </div>
+    </section>
+
+    <section id="Platforms">
+      <div class="subsection platforms-subsection">
+        <h2 class="section-heading">Platforms we work with</h2>
+        <h3 class="section-sub">
+          Select a business area to see the software categories and platforms
+          it covers.
+        </h3>
+
+        <div class="platform-grid">
+          <details class="platform-domain">
+            <summary><span class="platform-name">Finance and business operations</span><span class="platform-count">11 categories</span></summary>
+            <ul class="platform-list">
+              <li><span class="platform-cat"><abbr title="Enterprise Resource Planning">ERP</abbr></span><span class="platform-vendors">Oracle NetSuite, SAP S/4HANA Cloud</span></li>
+              <li><span class="platform-cat">Accounting</span><span class="platform-vendors">QuickBooks Online, Xero, Zoho Books</span></li>
+              <li><span class="platform-cat">Expense Management</span><span class="platform-vendors">SAP Concur, Expensify</span></li>
+              <li><span class="platform-cat">Billing and Subscriptions</span><span class="platform-vendors">Chargebee, Zuora</span></li>
+              <li><span class="platform-cat">Payroll</span><span class="platform-vendors">Gusto, ADP</span></li>
+              <li><span class="platform-cat"><abbr title="Financial Planning and Analysis / Enterprise Performance Management">FP&amp;A / EPM</abbr></span><span class="platform-vendors">Anaplan, Workday Adaptive Planning</span></li>
+              <li><span class="platform-cat"><abbr title="Source-to-Pay">Procurement / S2P</abbr></span><span class="platform-vendors">Coupa, SAP Ariba</span></li>
+              <li><span class="platform-cat">Tax Compliance</span><span class="platform-vendors">Avalara</span></li>
+              <li><span class="platform-cat">Treasury Management</span><span class="platform-vendors">Kyriba</span></li>
+              <li><span class="platform-cat"><abbr title="Governance, Risk and Compliance">GRC</abbr></span><span class="platform-vendors">MetricStream, ServiceNow IRM</span></li>
+              <li><span class="platform-cat">ESG Reporting</span><span class="platform-vendors">Workiva, Persefoni</span></li>
+            </ul>
+          </details>
+          <details class="platform-domain">
+            <summary><span class="platform-name">Sales and customer</span><span class="platform-count">13 categories</span></summary>
+            <ul class="platform-list">
+              <li><span class="platform-cat"><abbr title="Customer Relationship Management">CRM</abbr></span><span class="platform-vendors">Salesforce, HubSpot, Zoho CRM</span></li>
+              <li><span class="platform-cat"><abbr title="Configure, Price, Quote">CPQ</abbr></span><span class="platform-vendors">Salesforce Revenue Cloud, Salesforce CPQ</span></li>
+              <li><span class="platform-cat">Sales Engagement</span><span class="platform-vendors">Outreach, Salesloft</span></li>
+              <li><span class="platform-cat">Sales Intelligence</span><span class="platform-vendors">ZoomInfo, Apollo.io</span></li>
+              <li><span class="platform-cat"><abbr title="Partner Relationship Management">PRM</abbr></span><span class="platform-vendors">PartnerStack, Impartner</span></li>
+              <li><span class="platform-cat"><abbr title="Contract Lifecycle Management">CLM</abbr></span><span class="platform-vendors">Icertis, Ironclad</span></li>
+              <li><span class="platform-cat">E-Signature</span><span class="platform-vendors">DocuSign</span></li>
+              <li><span class="platform-cat">Help Desk / Support</span><span class="platform-vendors">Zendesk, Freshdesk</span></li>
+              <li><span class="platform-cat"><abbr title="Customer Success Management">CSM</abbr></span><span class="platform-vendors">Gainsight</span></li>
+              <li><span class="platform-cat"><abbr title="Contact Center as a Service">CCaaS</abbr></span><span class="platform-vendors">Genesys Cloud, Five9</span></li>
+              <li><span class="platform-cat"><abbr title="Communications Platform as a Service">CPaaS</abbr></span><span class="platform-vendors">Twilio</span></li>
+              <li><span class="platform-cat"><abbr title="Customer Data Platform">CDP</abbr></span><span class="platform-vendors">Segment, Adobe Real-Time CDP</span></li>
+              <li><span class="platform-cat">Experience Management</span><span class="platform-vendors">Qualtrics, Medallia</span></li>
+            </ul>
+          </details>
+          <details class="platform-domain">
+            <summary><span class="platform-name">Marketing</span><span class="platform-count">11 categories</span></summary>
+            <ul class="platform-list">
+              <li><span class="platform-cat">Marketing Automation</span><span class="platform-vendors">Marketo, HubSpot Marketing Hub</span></li>
+              <li><span class="platform-cat">Email Marketing</span><span class="platform-vendors">Mailchimp</span></li>
+              <li><span class="platform-cat"><abbr title="Content Management System">CMS</abbr></span><span class="platform-vendors">Contentful, WordPress VIP</span></li>
+              <li><span class="platform-cat"><abbr title="Digital Experience Platform">DXP</abbr></span><span class="platform-vendors">Adobe Experience Manager, Sitecore</span></li>
+              <li><span class="platform-cat">Website Builders</span><span class="platform-vendors">Webflow, Wix</span></li>
+              <li><span class="platform-cat">SEO</span><span class="platform-vendors">Semrush, Ahrefs</span></li>
+              <li><span class="platform-cat">Social Media Management</span><span class="platform-vendors">Hootsuite, Sprout Social</span></li>
+              <li><span class="platform-cat"><abbr title="Account-Based Marketing">ABM</abbr></span><span class="platform-vendors">6sense, Demandbase</span></li>
+              <li><span class="platform-cat"><abbr title="Digital Asset Management">DAM</abbr></span><span class="platform-vendors">Bynder</span></li>
+              <li><span class="platform-cat">Web Analytics</span><span class="platform-vendors">Google Analytics, Adobe Analytics</span></li>
+              <li><span class="platform-cat">Webinars and Events</span><span class="platform-vendors">ON24, Cvent</span></li>
+            </ul>
+          </details>
+          <details class="platform-domain">
+            <summary><span class="platform-name">HR and people</span><span class="platform-count">9 categories</span></summary>
+            <ul class="platform-list">
+              <li><span class="platform-cat"><abbr title="HR Management / Information System">HRMS / HRIS</abbr></span><span class="platform-vendors">BambooHR, Darwinbox, Keka</span></li>
+              <li><span class="platform-cat"><abbr title="Human Capital Management">HCM</abbr></span><span class="platform-vendors">Workday, SAP SuccessFactors</span></li>
+              <li><span class="platform-cat"><abbr title="Applicant Tracking System">ATS</abbr></span><span class="platform-vendors">Greenhouse, Lever</span></li>
+              <li><span class="platform-cat"><abbr title="Learning Management System">LMS</abbr></span><span class="platform-vendors">Docebo, Cornerstone, TalentLMS</span></li>
+              <li><span class="platform-cat"><abbr title="Learning Experience Platform">LXP</abbr></span><span class="platform-vendors">Degreed</span></li>
+              <li><span class="platform-cat">Performance Management</span><span class="platform-vendors">Lattice, 15Five</span></li>
+              <li><span class="platform-cat">Employee Experience</span><span class="platform-vendors">Culture Amp, Microsoft Viva</span></li>
+              <li><span class="platform-cat"><abbr title="Workforce Management">WFM</abbr></span><span class="platform-vendors">UKG, Deputy</span></li>
+              <li><span class="platform-cat"><abbr title="Employer of Record">EOR / Global Payroll</abbr></span><span class="platform-vendors">Deel, Remote</span></li>
+            </ul>
+          </details>
+          <details class="platform-domain">
+            <summary><span class="platform-name">IT operations</span><span class="platform-count">13 categories</span></summary>
+            <ul class="platform-list">
+              <li><span class="platform-cat"><abbr title="IT Service Management">ITSM</abbr></span><span class="platform-vendors">ServiceNow, Jira Service Management</span></li>
+              <li><span class="platform-cat"><abbr title="Enterprise Service Management">ESM</abbr></span><span class="platform-vendors">ServiceNow, Freshservice</span></li>
+              <li><span class="platform-cat"><abbr title="Application Performance Monitoring">Observability / APM</abbr></span><span class="platform-vendors">Datadog, Dynatrace, New Relic</span></li>
+              <li><span class="platform-cat">AIOps</span><span class="platform-vendors">BigPanda</span></li>
+              <li><span class="platform-cat">Incident Management</span><span class="platform-vendors">PagerDuty</span></li>
+              <li><span class="platform-cat">Workload Automation</span><span class="platform-vendors">BMC Control-M</span></li>
+              <li><span class="platform-cat"><abbr title="Unified Endpoint / Mobile Device Management">UEM / MDM</abbr></span><span class="platform-vendors">Microsoft Intune, Jamf</span></li>
+              <li><span class="platform-cat"><abbr title="Remote Monitoring and Management">RMM</abbr></span><span class="platform-vendors">NinjaOne</span></li>
+              <li><span class="platform-cat">SaaS / Software Asset Management</span><span class="platform-vendors">Zylo, Flexera</span></li>
+              <li><span class="platform-cat"><abbr title="Disaster Recovery as a Service">Backup and DRaaS</abbr></span><span class="platform-vendors">Druva</span></li>
+              <li><span class="platform-cat"><abbr title="Integration Platform as a Service">iPaaS</abbr></span><span class="platform-vendors">MuleSoft, Boomi, Workato, Zapier</span></li>
+              <li><span class="platform-cat"><abbr title="Robotic Process Automation">RPA</abbr></span><span class="platform-vendors">UiPath, Automation Anywhere</span></li>
+              <li><span class="platform-cat"><abbr title="Digital Adoption Platform">DAP</abbr></span><span class="platform-vendors">WalkMe, Whatfix</span></li>
+            </ul>
+          </details>
+          <details class="platform-domain">
+            <summary><span class="platform-name">Cybersecurity</span><span class="platform-count">11 categories</span></summary>
+            <ul class="platform-list">
+              <li><span class="platform-cat"><abbr title="Identity and Access Management / Identity as a Service">IAM / IDaaS</abbr></span><span class="platform-vendors">Okta, Microsoft Entra ID</span></li>
+              <li><span class="platform-cat"><abbr title="Privileged Access Management">PAM</abbr></span><span class="platform-vendors">CyberArk</span></li>
+              <li><span class="platform-cat"><abbr title="Security Information and Event Management">SIEM</abbr></span><span class="platform-vendors">Splunk Cloud, Microsoft Sentinel</span></li>
+              <li><span class="platform-cat"><abbr title="Security Orchestration, Automation and Response">SOAR</abbr></span><span class="platform-vendors">Cortex XSOAR</span></li>
+              <li><span class="platform-cat"><abbr title="Endpoint / Extended Detection and Response">EDR / XDR</abbr></span><span class="platform-vendors">CrowdStrike Falcon, SentinelOne</span></li>
+              <li><span class="platform-cat"><abbr title="Security Service Edge / Secure Access Service Edge">SSE / SASE</abbr></span><span class="platform-vendors">Zscaler, Netskope</span></li>
+              <li><span class="platform-cat"><abbr title="Cloud-Native Application Protection / Cloud Security Posture Management">CNAPP / CSPM</abbr></span><span class="platform-vendors">Wiz, Cortex Cloud (formerly Prisma Cloud)</span></li>
+              <li><span class="platform-cat">Email Security</span><span class="platform-vendors">Proofpoint, Mimecast</span></li>
+              <li><span class="platform-cat">Vulnerability Management</span><span class="platform-vendors">Tenable, Qualys</span></li>
+              <li><span class="platform-cat">Password Management</span><span class="platform-vendors">1Password</span></li>
+              <li><span class="platform-cat">Security Awareness Training</span><span class="platform-vendors">KnowBe4</span></li>
+            </ul>
+          </details>
+          <details class="platform-domain">
+            <summary><span class="platform-name">Collaboration and productivity</span><span class="platform-count">12 categories</span></summary>
+            <ul class="platform-list">
+              <li><span class="platform-cat">Office Suites</span><span class="platform-vendors">Microsoft 365, Google Workspace</span></li>
+              <li><span class="platform-cat"><abbr title="Unified Communications as a Service">UCaaS</abbr></span><span class="platform-vendors">Zoom, Microsoft Teams, RingCentral</span></li>
+              <li><span class="platform-cat">Team Chat</span><span class="platform-vendors">Slack</span></li>
+              <li><span class="platform-cat"><abbr title="Project and Portfolio Management">Work Management / PPM</abbr></span><span class="platform-vendors">Asana, monday.com, Jira, Smartsheet</span></li>
+              <li><span class="platform-cat">Knowledge Management</span><span class="platform-vendors">Confluence, Notion</span></li>
+              <li><span class="platform-cat"><abbr title="Enterprise Content Management">File Sharing / ECM</abbr></span><span class="platform-vendors">Box, Dropbox, SharePoint</span></li>
+              <li><span class="platform-cat">Online Whiteboard</span><span class="platform-vendors">Miro</span></li>
+              <li><span class="platform-cat">Design</span><span class="platform-vendors">Figma, Canva</span></li>
+              <li><span class="platform-cat">Scheduling</span><span class="platform-vendors">Calendly</span></li>
+              <li><span class="platform-cat">Forms and Surveys</span><span class="platform-vendors">Typeform, SurveyMonkey</span></li>
+              <li><span class="platform-cat">Board Management</span><span class="platform-vendors">Diligent</span></li>
+              <li><span class="platform-cat">Generative AI Assistants</span><span class="platform-vendors">Claude, ChatGPT Enterprise, Microsoft Copilot</span></li>
+            </ul>
+          </details>
+          <details class="platform-domain">
+            <summary><span class="platform-name">Developer and data</span><span class="platform-count">13 categories</span></summary>
+            <ul class="platform-list">
+              <li><span class="platform-cat">DevOps / CI/CD</span><span class="platform-vendors">GitHub, GitLab, CircleCI</span></li>
+              <li><span class="platform-cat"><abbr title="Backend as a Service">BaaS</abbr></span><span class="platform-vendors">Firebase, Supabase</span></li>
+              <li><span class="platform-cat"><abbr title="Database as a Service">DBaaS</abbr></span><span class="platform-vendors">MongoDB Atlas</span></li>
+              <li><span class="platform-cat">API Management</span><span class="platform-vendors">Apigee, Postman</span></li>
+              <li><span class="platform-cat">Feature Flags</span><span class="platform-vendors">LaunchDarkly</span></li>
+              <li><span class="platform-cat">Error Tracking</span><span class="platform-vendors">Sentry</span></li>
+              <li><span class="platform-cat"><abbr title="Business Intelligence">BI</abbr></span><span class="platform-vendors">Tableau Cloud, Power BI, Looker</span></li>
+              <li><span class="platform-cat">Data Warehouse / Lakehouse</span><span class="platform-vendors">Snowflake, Databricks, BigQuery</span></li>
+              <li><span class="platform-cat">ETL / ELT</span><span class="platform-vendors">Fivetran</span></li>
+              <li><span class="platform-cat">Reverse ETL</span><span class="platform-vendors">Hightouch, Census</span></li>
+              <li><span class="platform-cat"><abbr title="Master Data Management">MDM</abbr></span><span class="platform-vendors">Informatica, Reltio</span></li>
+              <li><span class="platform-cat">Data Catalog / Governance</span><span class="platform-vendors">Collibra, Alation</span></li>
+              <li><span class="platform-cat">Product Analytics</span><span class="platform-vendors">Mixpanel, Amplitude</span></li>
+            </ul>
+          </details>
+          <details class="platform-domain">
+            <summary><span class="platform-name">Supply chain and manufacturing</span><span class="platform-count">9 categories</span></summary>
+            <ul class="platform-list">
+              <li><span class="platform-cat"><abbr title="Supply Chain Management">SCM</abbr></span><span class="platform-vendors">Kinaxis, Blue Yonder, o9 Solutions</span></li>
+              <li><span class="platform-cat"><abbr title="Warehouse Management System">WMS</abbr></span><span class="platform-vendors">Manhattan Active WMS</span></li>
+              <li><span class="platform-cat"><abbr title="Transportation Management System">TMS</abbr></span><span class="platform-vendors">Oracle Transportation Management</span></li>
+              <li><span class="platform-cat"><abbr title="Manufacturing Execution System">MES</abbr></span><span class="platform-vendors">Plex (Rockwell)</span></li>
+              <li><span class="platform-cat"><abbr title="Product Lifecycle Management">PLM</abbr></span><span class="platform-vendors">PTC Windchill+, Arena</span></li>
+              <li><span class="platform-cat"><abbr title="Enterprise Asset Management / Computerized Maintenance Management System">EAM / CMMS</abbr></span><span class="platform-vendors">IBM Maximo, UpKeep</span></li>
+              <li><span class="platform-cat"><abbr title="Field Service Management">FSM</abbr></span><span class="platform-vendors">ServiceTitan, Salesforce Field Service</span></li>
+              <li><span class="platform-cat"><abbr title="Quality Management System">QMS</abbr></span><span class="platform-vendors">ETQ Reliance</span></li>
+              <li><span class="platform-cat">Fleet Management</span><span class="platform-vendors">Samsara</span></li>
+            </ul>
+          </details>
+          <details class="platform-domain">
+            <summary><span class="platform-name">Commerce</span><span class="platform-count">5 categories</span></summary>
+            <ul class="platform-list">
+              <li><span class="platform-cat">E-commerce Platforms</span><span class="platform-vendors">Shopify, BigCommerce, Salesforce Commerce Cloud</span></li>
+              <li><span class="platform-cat"><abbr title="Point of Sale">POS</abbr></span><span class="platform-vendors">Square, Toast</span></li>
+              <li><span class="platform-cat"><abbr title="Order Management System">OMS</abbr></span><span class="platform-vendors">Fluent Commerce</span></li>
+              <li><span class="platform-cat"><abbr title="Product Information Management">PIM</abbr></span><span class="platform-vendors">Akeneo, Salsify</span></li>
+              <li><span class="platform-cat">Payment Gateways</span><span class="platform-vendors">Stripe, Razorpay</span></li>
+            </ul>
+          </details>
+          <details class="platform-domain">
+            <summary><span class="platform-name">Vertical and industry SaaS</span><span class="platform-count">10 industries</span></summary>
+            <ul class="platform-list">
+              <li><span class="platform-cat"><abbr title="Banking, Financial Services and Insurance">BFSI</abbr></span><span class="platform-vendors">Mambu, Thought Machine (core banking); nCino (loan origination); Guidewire Cloud, Duck Creek (insurance); Addepar (wealth); Signzy (KYC)</span></li>
+              <li><span class="platform-cat">Healthcare</span><span class="platform-vendors">athenahealth (EHR and practice management)</span></li>
+              <li><span class="platform-cat">Life Sciences</span><span class="platform-vendors">Veeva Vault (clinical and regulatory)</span></li>
+              <li><span class="platform-cat">Education</span><span class="platform-vendors">Canvas (LMS), PowerSchool (SIS)</span></li>
+              <li><span class="platform-cat">Real Estate and Construction</span><span class="platform-vendors">AppFolio (property), Procore (construction)</span></li>
+              <li><span class="platform-cat">Hospitality</span><span class="platform-vendors">Oracle OPERA Cloud, Cloudbeds (hotel PMS)</span></li>
+              <li><span class="platform-cat">Legal</span><span class="platform-vendors">Clio (practice management), RelativityOne (e-Discovery)</span></li>
+              <li><span class="platform-cat">Automotive</span><span class="platform-vendors">CDK Global (dealer management)</span></li>
+              <li><span class="platform-cat">Nonprofit</span><span class="platform-vendors">Blackbaud (donor management)</span></li>
+              <li><span class="platform-cat">Utilities</span><span class="platform-vendors">Oracle Utilities Customer Cloud Service (CIS)</span></li>
+            </ul>
+          </details>
+        </div>
+
+        <h5 class="platform-note">
+          Product names and trademarks belong to their respective owners.
+          Listing a platform does not imply a partnership, certification or
+          endorsement by its vendor.
+        </h5>
       </div>
     </section>
 
@@ -177,18 +323,15 @@
 
           <div class="faqitem">
             <div class="faqquestion">
-              <h3>What services do you offer?</h3>
+              <h3>What does ThinkStrange do?</h3>
             </div>
             <div class="faqicon">
-              <i class="fa-solid fa-arrow-right faqfaicon"></i>
+              <i class="fa-solid fa-arrow-right faqfaicon" aria-hidden="true"></i>
             </div>
           </div>
           <div class="faqanswer">
             <h4>
-              We offer a comprehensive suite of services, including web
-              development for creating websites and web applications, UI/UX
-              design to enhance the user experience, and no-code template
-              solutions that enable rapid development without coding expertise.
+              We are a SaaS advisory and implementation firm. We help businesses select, implement, integrate and support the cloud software they use across finance, sales, marketing, HR, IT, security, data, supply chain and commerce.
             </h4>
           </div>
 
@@ -197,33 +340,54 @@
               <h3>Can you explain the process of working with your company?</h3>
             </div>
             <div class="faqicon">
-              <i class="fa-solid fa-arrow-right faqfaicon"></i>
+              <i class="fa-solid fa-arrow-right faqfaicon" aria-hidden="true"></i>
             </div>
           </div>
           <div class="faqanswer">
             <h4>
-              Our process begins with a thorough consultation to understand your
-              project requirements and goals. We then proceed with project
-              planning, followed by the design and development phases.
-              Throughout the project, we actively seek your feedback and make
-              necessary revisions to ensure your satisfaction. We complete the
-              project and provide ongoing support as needed.
+              Every engagement follows six stages: discovery, solution design, configuration, testing, go-live and ongoing optimization. We agree scope, owners and success measures with you before configuration begins, and review progress with you at each stage.
             </h4>
           </div>
 
           <div class="faqitem">
             <div class="faqquestion">
-              <h3>How long does it take to complete a typical project?</h3>
+              <h3>Which platforms do you support?</h3>
             </div>
             <div class="faqicon">
-              <i class="fa-solid fa-arrow-right faqfaicon"></i>
+              <i class="fa-solid fa-arrow-right faqfaicon" aria-hidden="true"></i>
             </div>
           </div>
           <div class="faqanswer">
             <h4>
-              Project timelines vary based on complexity and scope. We provide
-              customized estimates for each project, but it's important to note
-              that projects typically range from a few weeks to a few months.
+              The Platforms section lists the categories and products we work with, from ERP and CRM to identity, observability and data warehousing. If your platform is not listed, contact us and we will confirm whether we can support it.
+            </h4>
+          </div>
+
+          <div class="faqitem">
+            <div class="faqquestion">
+              <h3>Are you a certified partner of these vendors?</h3>
+            </div>
+            <div class="faqicon">
+              <i class="fa-solid fa-arrow-right faqfaicon" aria-hidden="true"></i>
+            </div>
+          </div>
+          <div class="faqanswer">
+            <h4>
+              Listing a platform does not imply a formal partnership or certification with its vendor. If your project requires a specific partner status or certification, tell us at the start and we will confirm what we hold for that platform.
+            </h4>
+          </div>
+
+          <div class="faqitem">
+            <div class="faqquestion">
+              <h3>How long does a typical project take?</h3>
+            </div>
+            <div class="faqicon">
+              <i class="fa-solid fa-arrow-right faqfaicon" aria-hidden="true"></i>
+            </div>
+          </div>
+          <div class="faqanswer">
+            <h4>
+              Timelines depend on scope. A single-tool rollout or integration typically takes a few weeks; a multi-system implementation such as ERP or HCM can take several months. We provide a project plan after discovery.
             </h4>
           </div>
 
@@ -232,121 +396,26 @@
               <h3>What is the cost of your services?</h3>
             </div>
             <div class="faqicon">
-              <i class="fa-solid fa-arrow-right faqfaicon"></i>
+              <i class="fa-solid fa-arrow-right faqfaicon" aria-hidden="true"></i>
             </div>
           </div>
           <div class="faqanswer">
             <h4>
-              Costs are project-specific and depend on factors like project
-              complexity, size, and specific client requirements. We provide
-              detailed, customized quotes after discussing your project needs.
-            </h4>
-          </div>
-
-          <div class="faqitem">
-            <div class="faqquestion">
-              <h3>Do you have experience in our industry or niche?</h3>
-            </div>
-            <div class="faqicon">
-              <i class="fa-solid fa-arrow-right faqfaicon"></i>
-            </div>
-          </div>
-          <div class="faqanswer">
-            <h4>
-              We have experience working with clients across a wide range of
-              industries and niches. Our adaptable approach allows us to tailor
-              our services to your specific industry, ensuring a solution that
-              meets your unique needs.
-            </h4>
-          </div>
-
-          <div class="faqitem">
-            <div class="faqquestion">
-              <h3>
-                Can you provide examples of past work or client success stories?
-              </h3>
-            </div>
-            <div class="faqicon">
-              <i class="fa-solid fa-arrow-right faqfaicon"></i>
-            </div>
-          </div>
-          <div class="faqanswer">
-            <h4>
-              Absolutely. We have an extensive portfolio showcasing our past
-              projects and client success stories. These examples offer insights
-              into our expertise and capabilities.
-            </h4>
-          </div>
-
-          <div class="faqitem">
-            <div class="faqquestion">
-              <h3>
-                Do you offer ongoing maintenance and support after the project
-                is complete?
-              </h3>
-            </div>
-            <div class="faqicon">
-              <i class="fa-solid fa-arrow-right faqfaicon"></i>
-            </div>
-          </div>
-          <div class="faqanswer">
-            <h4>
-              Yes, we provide ongoing maintenance and support services to ensure
-              your website or application remains optimized, secure, and
-              up-to-date. We offer various support plans tailored to your needs.
-            </h4>
-          </div>
-
-          <div class="faqitem">
-            <div class="faqquestion">
-              <h3>
-                How do you handle revisions or changes to the website during the
-                development process?
-              </h3>
-            </div>
-            <div class="faqicon">
-              <i class="fa-solid fa-arrow-right faqfaicon"></i>
-            </div>
-          </div>
-
-          <div class="faqanswer">
-            <h4>
-              We help you create and maintain websites and applications without
-              writing any code. We choose the right platform for your needs and
-              build a custom solution that meets your specific requirements.
-            </h4>
-          </div>
-          <div class="faqitem">
-            <div class="faqquestion">
-              <h3>What sets our company apart from competitors?</h3>
-            </div>
-            <div class="faqicon">
-              <i class="fa-solid fa-arrow-right faqfaicon"></i>
-            </div>
-          </div>
-          <div class="faqanswer">
-            <h4>
-              What distinguishes us is our commitment to combining technical
-              expertise with cutting-edge design aesthetics and the innovative
-              use of no-code solutions. This unique blend ensures our clients
-              receive a comprehensive and forward-thinking service.
+              Costs depend on the platforms involved, the number of users and integrations, and the data to migrate. We provide a detailed quote after an initial consultation. Software licences are billed by the vendor and are separate from our fees.
             </h4>
           </div>
 
           <div class="faqitem" style="border-bottom: none; padding-bottom: 0">
             <div class="faqquestion">
-              <h3>How do you handle revisions or changes during a project?</h3>
+              <h3>Do you offer support after go-live?</h3>
             </div>
             <div class="faqicon">
-              <i class="fa-solid fa-arrow-right faqfaicon"></i>
+              <i class="fa-solid fa-arrow-right faqfaicon" aria-hidden="true"></i>
             </div>
           </div>
           <div class="faqanswer">
             <h4>
-              We have a well-defined process for addressing revisions and
-              changes during a project. We prioritize open and clear
-              communication with our clients throughout the project, allowing
-              for flexibility and necessary adjustments.
+              Yes. We offer ongoing administration, user support, release and upgrade management, and periodic reviews of licence usage and integrations.
             </h4>
           </div>
         </div>
@@ -358,124 +427,61 @@
         <div>
           <div>
             <h2>
-              Need help in building your ideas? <br />Drop us a line with your
-              request.
+              Tell us about the software<br />you run today.
             </h2>
           </div>
           <div>
             <h3>
-              Take the first step towards launching a successful web app by
-              contacting our team of skilled web developers. We can't wait to
-              hear about your idea!
+              Share the tools you use, what is not working and what you plan to
+              change. We will reply with suggested next steps.
             </h3>
           </div>
         </div>
         <div>
           <form id="contactForm" action="process_form.php" method="post">
-            <input class="field" type="text" name="name" placeholder="Name" />
-            <input class="field" type="text" name="email" placeholder="Email" />
+            <input class="field" type="text" name="name" autocomplete="name" aria-label="Name" placeholder="Name…" required />
+            <input class="field" type="email" name="email" autocomplete="email" spellcheck="false" aria-label="Email" placeholder="name@company.com…" required />
             <textarea
               class="field"
               name="message"
-              placeholder="Message"
+              aria-label="Message"
+              placeholder="Current tools, goals and timeline…"
             ></textarea>
-            <div id="checkflex">
+            <fieldset id="checkflex">
+              <legend class="visually-hidden">Services of interest</legend>
               <label class="servicecheckbox">
-                <input type="checkbox" />
-                <span>Web Dev</span>
+                <input type="checkbox" name="services[]" value="Advisory" />
+                <span>Advisory</span>
               </label>
-
               <label class="servicecheckbox">
-                <input type="checkbox" />
-                <span>App Dev</span>
+                <input type="checkbox" name="services[]" value="Implementation" />
+                <span>Implementation</span>
               </label>
-
               <label class="servicecheckbox">
-                <input type="checkbox" />
-                <span>UI / UX Design</span>
+                <input type="checkbox" name="services[]" value="Integration" />
+                <span>Integration</span>
               </label>
-
               <label class="servicecheckbox">
-                <input type="checkbox" />
-                <span>Graphic Design</span>
+                <input type="checkbox" name="services[]" value="Data migration" />
+                <span>Data migration</span>
               </label>
-
               <label class="servicecheckbox">
-                <input type="checkbox" />
-                <span>No–code</span>
+                <input type="checkbox" name="services[]" value="Security" />
+                <span>Security</span>
               </label>
-
               <label class="servicecheckbox">
-                <input type="checkbox" />
-                <span>A.I Prompting</span>
+                <input type="checkbox" name="services[]" value="Managed support" />
+                <span>Managed support</span>
               </label>
-            </div>
+            </fieldset>
             <div>
-              <button type="submit" id="submitbutton">Submit</button>
+              <button type="submit" id="submitbutton">Send enquiry</button>
             </div>
           </form>
         </div>
       </div>
     </section>
 
-    <!-- <section id="CTA">
-      <div class="subsection CTA-subsection">
-        <div>
-          <div>
-            <h2>
-              Need help in building your ideas? <br />Drop us a line with your
-              request.
-            </h2>
-          </div>
-          <div>
-            <h3>
-              Take the first step towards launching a successful web app by
-              contacting our team of skilled web developers. We can't wait to
-              hear about your idea!
-            </h3>
-          </div>
-        </div>
-        <div>
-          <input class="field" type="text" placeholder="Name" />
-          <input class="field" type="text" placeholder="Email" />
-          <textarea class="field" type="text" placeholder="Message"></textarea>
-          <div id="checkflex">
-            <label class="servicecheckbox">
-              <input type="checkbox" />
-              <span>Web Dev</span>
-            </label>
-
-            <label class="servicecheckbox">
-              <input type="checkbox" />
-              <span>App Dev</span>
-            </label>
-
-            <label class="servicecheckbox">
-              <input type="checkbox" />
-              <span>UI / UX Design</span>
-            </label>
-
-            <label class="servicecheckbox">
-              <input type="checkbox" />
-              <span>Graphic Design</span>
-            </label>
-
-            <label class="servicecheckbox">
-              <input type="checkbox" />
-              <span>No–code</span>
-            </label>
-
-            <label class="servicecheckbox">
-              <input type="checkbox" />
-              <span>A.I Prompting</span>
-            </label>
-          </div>
-          <div>
-            <button id="submitbutton">Submit</button>
-          </div>
-        </div>
-      </div>
-    </section> -->
 
     <footer>
       <div class="subsection footer-subsection">
